@@ -1,0 +1,403 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>YOUR GYM | ELITE PERFORMANCE DEFINED</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=DM+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .orange-bloom {
+            box-shadow: 0 0 20px 0 rgba(239, 130, 24, 0.3);
+        }
+        .orange-bloom:hover {
+            box-shadow: 0 0 30px 0 rgba(239, 130, 24, 0.5);
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0e0e0e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353535;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #EF8218;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#353535",
+                        "surface-bright": "#393939",
+                        "primary-container": "#ef8218",
+                        "secondary-container": "#454747",
+                        "tertiary-fixed": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "on-secondary-container": "#b4b5b5",
+                        "energy-orange": "#EF8218",
+                        "tertiary-container": "#a09e9e",
+                        "on-secondary": "#2f3131",
+                        "on-primary-container": "#562a00",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-fixed-variant": "#454747",
+                        "surface-container": "#1f1f1f",
+                        "inverse-primary": "#934b00",
+                        "surface": "#131313",
+                        "on-tertiary": "#313030",
+                        "primary": "#ffb781",
+                        "tertiary": "#c8c6c5",
+                        "primary-fixed": "#ffdcc5",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "surface-soft": "#141414",
+                        "warm-white": "#FEF6F5",
+                        "surface-variant": "#353535",
+                        "surface-container-high": "#2a2a2a",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-primary-fixed": "#301400",
+                        "surface-tint": "#ffb781",
+                        "on-primary": "#4f2500",
+                        "on-surface-variant": "#dcc1b0",
+                        "outline-variant": "#564336",
+                        "on-tertiary-container": "#363635",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "secondary-fixed": "#e2e2e2",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "secondary": "#c6c6c7",
+                        "surface-container-low": "#1b1b1b",
+                        "outline": "#a48c7c",
+                        "inverse-surface": "#e2e2e2",
+                        "on-surface": "#e2e2e2",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "inverse-on-surface": "#303030",
+                        "background": "#131313",
+                        "surface-dim": "#131313",
+                        "on-background": "#e2e2e2",
+                        "on-primary-fixed-variant": "#703800",
+                        "primary-fixed-dim": "#ffb781",
+                        "on-error": "#690005"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-gap-lg": "120px",
+                        "section-gap-sm": "64px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["DM Sans"],
+                        "headline-md": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-md": ["DM Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "800"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background selection:bg-energy-orange selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-white/10 shadow-sm">
+<div class="flex justify-between items-center px-gutter py-base max-w-container-max mx-auto w-full">
+<div class="font-headline-md text-headline-md font-black tracking-tighter text-energy-orange">YOUR GYM</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8">
+<a class="font-headline-md text-headline-md font-bold border-b-2 border-energy-orange pb-1 text-energy-orange" href="index.html">Home</a>
+<a class="font-body-lg text-body-lg text-on-surface font-medium hover:text-energy-orange transition-colors" href="index1.html">Memberships</a>
+<a class="font-body-lg text-body-lg text-on-surface font-medium hover:text-energy-orange transition-colors" href="index2.html">Classes</a>
+<a class="font-body-lg text-body-lg text-on-surface font-medium hover:text-energy-orange transition-colors" href="index3.html">Personal Training</a>
+<a class="font-body-lg text-body-lg text-on-surface font-medium hover:text-energy-orange transition-colors" href="index4.html">Locations</a>
+</div>
+<div class="flex items-center gap-base">
+<button class="orange-bloom bg-energy-orange text-on-primary-container font-headline-md text-headline-md font-bold px-6 py-2 transition-transform active:scale-95">JOIN NOW</button>
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-contrast photograph of a muscular athlete training in a dark, atmospheric boutique gym. Harsh, moody directional lighting illuminates the sweat and determination on the athlete's face, casting long dramatic shadows. The environment features industrial raw concrete textures and warm energy-orange accent lights that glow in the background. The visual style is elite, gritty yet polished, with a deep black and orange color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-yZAx7p62EDppafvXOX78ZqF1f8MHt14fwDwNXzQuEsjX16pvYph04VwfpimQ2dMPVfx3tgVpjDtcedGhd7BU_E4sqFagc9k8Sr3MM1L3zNFtEbjSgNN_G0x8laUCRUREj6-usTE2-4GSVQ7IsWgeaXvJR3nNPt0E5AicdvupUO2DHB-NCTDEmtq2_Mm5b4OnWUmdhwYGVYIagVe7h_6ZxhSC2c1dPKhWYy_8byZPsqsGxxDn3Ks6zEk-h-hQHUiVBTkFgSMYNuUP">
+</div>
+<div class="relative z-20 max-w-container-max w-full px-gutter">
+<div class="max-w-3xl">
+<span class="font-label-caps text-label-caps text-energy-orange tracking-[0.3em] mb-4 block">ESTABLISHED 2024</span>
+<h1 class="font-display-lg text-display-lg md:text-display-lg mb-6 leading-none">DEFY YOUR <br><span class="text-energy-orange">LIMITS</span></h1>
+<p class="font-body-lg text-body-lg text-on-secondary-container max-w-xl mb-10">Experience the apex of human performance. Our elite training facility combines industrial intensity with luxury refinement to push you further than ever before.</p>
+<div class="flex flex-col sm:flex-row gap-base">
+<button class="orange-bloom bg-energy-orange text-on-primary-container font-headline-md text-headline-md font-bold px-10 py-5 transition-all">GET STARTED</button>
+<button class="border border-white/20 hover:bg-white/10 text-on-surface font-headline-md text-headline-md font-bold px-10 py-5 transition-all">VIEW CLASSES</button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+<span class="material-symbols-outlined text-4xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Our Philosophy -->
+<section class="py-section-gap-lg bg-background">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 border-t-2 border-l-2 border-energy-orange/30"></div>
+<img class="w-full h-[500px] object-cover grayscale brightness-75 border border-surface-variant" data-alt="An artistic black and white close-up of heavy gym equipment, showcasing the industrial textures of iron and steel. Subtle warm glows highlight the intricate details of the weights. The composition is clean and premium, focusing on the raw materials of strength. The mood is sophisticated and focused, emphasizing the beauty of elite fitness tools." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCynowNxe5v9YtSeSDQ_lzsDzHdL8tjhja2jHOC0P1YjNrSe01o9i_xBSKewLh4YE8fL33m4mF3p_ss9EjLa7tqNIYvmUVj977TK4q_7ev6QdoBnfU9bR7ka4LQ3cuwEpmTeozsas0krQxuMq_jAQooWCLdf8Y-2SjcAHp9S3MVY5OxJUUiekGcKA_DWFyi_NLsVVjgzTbwWurRW_iPueftM9sRzb7CBwcW_jQpDru2tFkqrScxp88OikPtVaR8mLju9l7j_oFlEby">
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-energy-orange mb-4 block uppercase tracking-widest">The Core Ethos</span>
+<h2 class="font-headline-lg text-headline-lg mb-8 leading-tight">PREMIUM PERFORMANCE <br>WITHOUT COMPROMISE</h2>
+<div class="space-y-6">
+<div class="flex gap-gutter">
+<div class="w-12 h-12 shrink-0 bg-surface-container-high flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-energy-orange">bolt</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md mb-2">High-Octane Atmosphere</h4>
+<p class="font-body-md text-body-md text-on-secondary-container">Designed to stimulate the senses and drive motivation through expert lighting, sound, and industrial aesthetics.</p>
+</div>
+</div>
+<div class="flex gap-gutter">
+<div class="w-12 h-12 shrink-0 bg-surface-container-high flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-energy-orange">monitoring</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md mb-2">Data-Driven Training</h4>
+<p class="font-body-md text-body-md text-on-secondary-container">Leverage state-of-the-art biometrics and tracking to optimize every rep, ensuring you hit your peak efficiency.</p>
+</div>
+</div>
+<div class="flex gap-gutter">
+<div class="w-12 h-12 shrink-0 bg-surface-container-high flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-energy-orange">verified_user</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md mb-2">Elite Mentorship</h4>
+<p class="font-body-md text-body-md text-on-secondary-container">Our trainers are not just coaches; they are performance architects dedicated to your physical evolution.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Classes Horizontal Scroll -->
+<section class="py-section-gap-lg bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter mb-12 flex justify-between items-end">
+<div>
+<span class="font-label-caps text-label-caps text-energy-orange mb-4 block uppercase tracking-widest">Unrivaled Selection</span>
+<h2 class="font-headline-lg text-headline-lg leading-none">FEATURED SESSIONS</h2>
+</div>
+<div class="hidden md:flex gap-4">
+<button class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-energy-orange hover:text-black transition-all" id="prevBtn">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-energy-orange hover:text-black transition-all" id="nextBtn">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-8 px-gutter snap-x snap-mandatory" id="scrollContainer">
+<!-- HIIT -->
+<div class="min-w-[300px] md:min-w-[450px] snap-start group relative overflow-hidden bg-surface-soft border border-surface-variant">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-hover:rotate-1" data-alt="A dynamic action shot of a person performing intense HIIT training in a dark gym. Water droplets fly through the air, catching the bright orange backlighting. The scene is full of kinetic energy and sweat, representing high-intensity effort. The style is sharp and high-contrast, with dark shadows and vibrant highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB667ZfkX0F7jW6bxPM6lGnZeF2gvQnR2j2_tTk3TE5Eyj1QTbhGwC1HaiA0KQWjtLG26BGlGSMzjsmxd9rmtck7xVLnRWhx9iz1FMkO2VIq1q557T_HwGam0-C6s1yRm_viOFOdJF_sfYXkD7W2EtuYwiY0LKNlbp4gc5yEQ5VWkJfx8KIPea2ujO_izC5oLtjpdqrIZS-UZoGl6DqQZ3TQn_u-WmgZlw2Pb2hXFG27x8q8IFOV1ubI5ThW-xcxOwqlRqxYGSTRQF">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="font-label-caps text-label-caps text-energy-orange mb-2 block">POWER &amp; SPEED</span>
+<h3 class="font-headline-lg text-headline-lg mb-2">HIIT CORE</h3>
+</div>
+<span class="font-label-caps text-label-caps mb-4 opacity-60">45 MIN</span>
+</div>
+<button class="w-full mt-4 py-4 border border-white/20 hover:bg-energy-orange hover:text-black hover:border-energy-orange transition-all font-bold">RESERVE SPOT</button>
+</div>
+</div>
+<!-- Strength -->
+<div class="min-w-[300px] md:min-w-[450px] snap-start group relative overflow-hidden bg-surface-soft border border-surface-variant">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-hover:rotate-1" data-alt="A powerful low-angle shot of a person lifting a heavy barbell in a gym with industrial aesthetics. Dust particles are visible in shafts of golden-orange light. The focus is on the strain and muscle definition. The atmosphere is quiet, intense, and focused, utilizing a dark-mode palette with dramatic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVlemDlyEOIobg8vCp6nUkSBZX2n02CLigG3Y3qq9ITzvZqSCeh3LtIXXjxosdQdEtN0WXTARMb5wvbhajW_TQ79kU5w0_N7zVhDIXlHB_Jt47ibfHv9xYrFu63_aVjBUV6lbw77PYgmyn1rGFpGAoczSvlwQtd3N7E96xLsS0VK-c8U2Z2shuyeboPCw1np2fuNn0D94QJcG6Ia7VcGCtuIDT3AxwTmA2MbFGNwxZcXc0iJFEYa_AREK1AkB4jSpbxbBM23DbieMG">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="font-label-caps text-label-caps text-energy-orange mb-2 block">RAW POWER</span>
+<h3 class="font-headline-lg text-headline-lg mb-2">STRENGTH X</h3>
+</div>
+<span class="font-label-caps text-label-caps mb-4 opacity-60">60 MIN</span>
+</div>
+<button class="w-full mt-4 py-4 border border-white/20 hover:bg-energy-orange hover:text-black hover:border-energy-orange transition-all font-bold">RESERVE SPOT</button>
+</div>
+</div>
+<!-- Yoga -->
+<div class="min-w-[300px] md:min-w-[450px] snap-start group relative overflow-hidden bg-surface-soft border border-surface-variant">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-hover:rotate-1" data-alt="A serene yet powerful image of a person in a complex yoga pose against a dark, minimalist background. A soft orange glow emanates from below, creating a sense of inner energy and peace. The visual style is premium and clean, focusing on alignment and flexibility within a dark-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_Azhbvyez6e193MOlC0Et0y3_D3TwaPQsEI_9CfRImQ_OL2Bx0UGYP4pbprhWkoXL0mELvIbNoRxhGhe0P4zYoBGU_GXCESGtXF7Wpjb5F4tj-uztRVJjP0okJ8A8p9pRsKRlh3ezpT9Wrmoa6y6LvqLTTg9s9SRY6gc7yFBJ-HzuqAUJdMoFj6yh_M0Ype2QG_ZGAR-O5faPwNpmFWDR_98-xdX6WmESQpFSN-BrO7daUhfmlMQbSdWlpQNDAPycuFl5CmGem25Y">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="font-label-caps text-label-caps text-energy-orange mb-2 block">FLOW &amp; RECOVERY</span>
+<h3 class="font-headline-lg text-headline-lg mb-2">ZEN STRENGTH</h3>
+</div>
+<span class="font-label-caps text-label-caps mb-4 opacity-60">75 MIN</span>
+</div>
+<button class="w-full mt-4 py-4 border border-white/20 hover:bg-energy-orange hover:text-black hover:border-energy-orange transition-all font-bold">RESERVE SPOT</button>
+</div>
+</div>
+<!-- Boxing -->
+<div class="min-w-[300px] md:min-w-[450px] snap-start group relative overflow-hidden bg-surface-soft border border-surface-variant">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-hover:rotate-1" data-alt="A gritty, high-intensity boxing training scene. Leather gloves hitting a heavy bag with high-speed motion blur. The gym is dark with smoke-like mist caught in orange spotlights. The mood is aggressive, focused, and high-energy, with deep blacks and vibrant orange accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQMDBbwWTRpt95bxDlOrtlsQQpDSTOsnBOYgr4snrgB1adxwN-7ZVvA3Lmi8GBn1Po8NkGlXBOHZiCitbWsy9_q_tsQ7pozlHEvSyqtMH1cHrzzqj81cdgxqCKMr3DVdpycngCUfB2C3XGZTLgabVI1cEkrE49jzaFkZB0tUIYIR4Mmm8KI7TaX34LaO5xYtFFRFuRTKx2FTB1VsxMLDdgHczj4F1e-G-V0fonr-_GVE5qK9FQbftHdDNxJsWTVHw_ZY983RRX_XIs">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="font-label-caps text-label-caps text-energy-orange mb-2 block">COMBAT READY</span>
+<h3 class="font-headline-lg text-headline-lg mb-2">SHADOW BOX</h3>
+</div>
+<span class="font-label-caps text-label-caps mb-4 opacity-60">50 MIN</span>
+</div>
+<button class="w-full mt-4 py-4 border border-white/20 hover:bg-energy-orange hover:text-black hover:border-energy-orange transition-all font-bold">RESERVE SPOT</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap-lg relative overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.2] scale-105" data-alt="A wide, sweeping view of a modern, elite fitness facility at night. The space is massive with rows of high-end equipment under cool blue and warm orange architectural lighting. The scene is immaculate and quiet, conveying a sense of premium exclusivity and readiness. The style is cinematic and high-end industrial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7iegmu5_TLQmCPWO4nY-m77yTC6RovGlQnk0CudSbBfw9d59NiAxQMy_MCczuydptEXc2btnRUReB7yRZS-DtXn_ty2he1bzI6I1Aao_oHXXiirRJY9aN2T6rYAKGXTn1aJ_ZmuItJ3Hu-EBu2xndTPZRgfmQ7PEAuSMofhM8So7JqTMxMvdyQE2A913y1PCJinA7VvTISFQrRyPgCEJPws4VeOMnNcOr9EmRl2YEjjGqQbub4VoU2TdMaGH7DPan25ytnZ8mxVWv">
+<div class="absolute inset-0 bg-energy-orange/5 mix-blend-overlay"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 leading-none">START YOUR <br>JOURNEY TODAY</h2>
+<p class="font-body-lg text-body-lg text-on-secondary-container max-w-2xl mx-auto mb-12">Stop waiting for the perfect moment. Create it. Join our community of elite athletes and redefine what is possible for your body and mind.</p>
+<div class="bg-surface-container p-8 md:p-12 max-w-4xl mx-auto border border-white/10 backdrop-blur-sm">
+<form class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="text-left">
+<label class="font-label-caps text-label-caps text-energy-orange mb-2 block">FULL NAME</label>
+<input class="w-full bg-transparent border-b border-white/20 py-3 text-on-surface focus:outline-none focus:border-energy-orange transition-all" placeholder="John Doe" type="text">
+</div>
+<div class="text-left">
+<label class="font-label-caps text-label-caps text-energy-orange mb-2 block">EMAIL ADDRESS</label>
+<input class="w-full bg-transparent border-b border-white/20 py-3 text-on-surface focus:outline-none focus:border-energy-orange transition-all" placeholder="john@example.com" type="email">
+</div>
+<div class="flex items-end">
+<button class="w-full orange-bloom bg-energy-orange text-on-primary-container font-headline-md text-headline-md font-bold py-3 transition-transform active:scale-95">JOIN THE ELITE</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-surface-variant">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-base py-section-gap-sm px-gutter max-w-container-max mx-auto">
+<div>
+<div class="font-headline-md text-headline-md font-black text-on-surface mb-6 uppercase">YOUR GYM</div>
+<p class="font-body-md text-body-md text-on-secondary-container max-w-xs mb-8">Elevating fitness to an art form. Join the premier destination for elite performance training.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-white/10 flex items-center justify-center hover:text-energy-orange transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+<a class="w-10 h-10 border border-white/10 flex items-center justify-center hover:text-energy-orange transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 border border-white/10 flex items-center justify-center hover:text-energy-orange transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">thumb_up</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-energy-orange">EXPLORE</h5>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-on-surface transition-colors" href="{{DATA:SCREEN:SCREEN_2}}">Memberships</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-on-surface transition-colors" href="{{DATA:SCREEN:SCREEN_5}}">Classes</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-on-surface transition-colors" href="{{DATA:SCREEN:SCREEN_4}}">Personal Training</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-on-surface transition-colors" href="#">Locations</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-energy-orange">COMPANY</h5>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-on-surface transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-on-surface transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-on-surface transition-colors" href="#">Contact</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-on-surface transition-colors" href="#">Careers</a>
+</div>
+</div>
+</div>
+<div class="py-gutter border-t border-white/5 text-center">
+<p class="font-label-caps text-[10px] text-on-tertiary-fixed-variant opacity-50">© 2024 YOUR GYM. ALL RIGHTS RESERVED. ELITE PERFORMANCE DEFINED.</p>
+</div>
+</footer>
+<script>
+        // Simple horizontal scroll control
+        const scrollContainer = document.getElementById('scrollContainer');
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtn = document.getElementById('prevBtn');
+
+        if (nextBtn && prevBtn && scrollContainer) {
+            nextBtn.addEventListener('click', () => {
+                scrollContainer.scrollBy({ left: 500, behavior: 'smooth' });
+            });
+            prevBtn.addEventListener('click', () => {
+                scrollContainer.scrollBy({ left: -500, behavior: 'smooth' });
+            });
+        }
+
+        // Parallax effect for hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroImg = document.querySelector('section img');
+            if (heroImg) {
+                heroImg.style.transform = `translateY(${scrolled * 0.3}px)`;
+            }
+        });
+    </script>
+
+
+</body></html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Locations | YOUR GYM</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=DM+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline": "#a48c7c",
+                      "on-secondary-fixed-variant": "#454747",
+                      "surface-tint": "#ffb781",
+                      "surface-variant": "#353535",
+                      "on-tertiary": "#313030",
+                      "surface-container-low": "#1b1b1b",
+                      "on-tertiary-container": "#363635",
+                      "outline-variant": "#564336",
+                      "secondary-fixed": "#e2e2e2",
+                      "inverse-primary": "#934b00",
+                      "on-surface": "#e2e2e2",
+                      "on-background": "#e2e2e2",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary": "#2f3131",
+                      "background": "#131313",
+                      "inverse-surface": "#e2e2e2",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "tertiary-fixed": "#e5e2e1",
+                      "on-error": "#690005",
+                      "tertiary": "#c8c6c5",
+                      "secondary": "#c6c6c7",
+                      "surface-dim": "#131313",
+                      "on-secondary-container": "#b4b5b5",
+                      "surface-container-highest": "#353535",
+                      "surface": "#131313",
+                      "surface-container-high": "#2a2a2a",
+                      "surface-bright": "#393939",
+                      "on-primary": "#4f2500",
+                      "secondary-container": "#454747",
+                      "primary": "#ffb781",
+                      "surface-soft": "#141414",
+                      "primary-container": "#ef8218",
+                      "tertiary-fixed-dim": "#c8c6c5",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "on-surface-variant": "#dcc1b0",
+                      "energy-orange": "#EF8218",
+                      "error-container": "#93000a",
+                      "inverse-on-surface": "#303030",
+                      "on-primary-container": "#562a00",
+                      "on-tertiary-fixed": "#1c1b1b",
+                      "on-primary-fixed-variant": "#703800",
+                      "on-primary-fixed": "#301400",
+                      "warm-white": "#FEF6F5",
+                      "error": "#ffb4ab",
+                      "on-tertiary-fixed-variant": "#474646",
+                      "surface-container": "#1f1f1f",
+                      "primary-fixed": "#ffdcc5",
+                      "primary-fixed-dim": "#ffb781",
+                      "tertiary-container": "#a09e9e",
+                      "surface-container-lowest": "#0e0e0e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-gap-sm": "64px",
+                      "section-gap-lg": "120px",
+                      "margin-mobile": "20px",
+                      "container-max": "1280px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Montserrat"],
+                      "headline-lg-mobile": ["Montserrat"],
+                      "headline-lg": ["Montserrat"],
+                      "body-md": ["DM Sans"],
+                      "body-lg": ["DM Sans"],
+                      "display-lg-mobile": ["Montserrat"],
+                      "label-caps": ["JetBrains Mono"],
+                      "display-lg": ["Montserrat"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "800"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "900"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { background-color: #131313; color: #e2e2e2; }
+        .glow-orange { filter: drop-shadow(0 0 10px rgba(239, 130, 24, 0.4)); }
+        .card-inner-border { border: 1px solid rgba(255, 255, 255, 0.1); }
+        .glass-nav { background: rgba(19, 19, 19, 0.8); backdrop-filter: blur(12px); }
+        .transition-standard { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-white/10 shadow-sm">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-black tracking-tighter text-on-surface">YOUR GYM</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-energy-orange transition-all duration-300 font-body-md text-body-md" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-energy-orange transition-all duration-300 font-body-md text-body-md" href="index1.html">Memberships</a>
+<a class="text-on-surface-variant hover:text-energy-orange transition-all duration-300 font-body-md text-body-md" href="index2.html">Classes</a>
+<a class="text-on-surface-variant hover:text-energy-orange transition-all duration-300 font-body-md text-body-md" href="index3.html">Personal Training</a>
+<a class="text-energy-orange font-bold border-b-2 border-energy-orange pb-1 font-body-md text-body-md" href="index4.html">Locations</a>
+</div>
+<button class="bg-energy-orange text-on-primary-container px-6 py-3 font-label-caps text-label-caps font-bold hover:scale-105 active:scale-95 transition-standard glow-orange">
+                JOIN NOW
+            </button>
+</div>
+</nav>
+<!-- Hero Search Section -->
+<header class="relative pt-32 pb-section-gap-sm md:pt-48 md:pb-section-gap-lg px-gutter">
+<div class="max-w-container-max mx-auto flex flex-col items-center text-center">
+<span class="font-label-caps text-label-caps text-energy-orange tracking-widest mb-4">ESTABLISH YOUR DOMINANCE</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-8 max-w-4xl">FIND YOUR NEAREST APEX</h1>
+<div class="w-full max-w-2xl relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-energy-orange to-transparent opacity-20 blur group-focus-within:opacity-40 transition-standard"></div>
+<div class="relative flex items-center bg-surface-container-high border-b border-white/20 px-6 py-4">
+<span class="material-symbols-outlined text-energy-orange mr-4" data-icon="search">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface placeholder-on-surface-variant font-label-caps text-label-caps" placeholder="ENTER ZIP CODE OR CITY" type="text"/>
+<button class="text-energy-orange font-bold hover:translate-x-1 transition-standard ml-4">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Map Visualization Section -->
+<section class="px-gutter pb-section-gap-lg">
+<div class="max-w-container-max mx-auto h-[400px] md:h-[600px] relative rounded-xl overflow-hidden bg-surface-container-low border border-white/5">
+<div class="absolute inset-0 opacity-40 grayscale contrast-125">
+<img class="w-full h-full object-cover" data-alt="A stylized, high-contrast dark mode map visualization showing various urban districts. The map features a monochromatic dark aesthetic with subtle glowing orange nodes representing elite gym locations. The lighting is moody and technical, emphasizing a high-performance network across a metropolitan grid. Premium industrial textures and clean cartography lines are visible." data-location="New York" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjpPlLV2PxMfRoXZ2w4gY2VtGvLQFXKh0IkM3k_ZnoCE5fSj1fF8RGF8EzJRwrZiZ4PgIqrsRhN9xxYi0LLxODGaOM9AD0UUYBzSsautHz_KtV3t3NalTepCDMIP5-bkeplroT9Fo0QbdSJZA4PWTCVx_Dva6_ch-m9GMm_Td3OFeA0qWUTfTNpWciD7AQqlQ_XCrBqN62_9-H6JKqBKKboDdTR2cqLrsBGeuBI6kdvSpp3e2NdyLTol1ncrdCOHOvkCFa25M9pmmb"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50 pointer-events-none"></div>
+<!-- Map Markers (Simulated) -->
+<div class="absolute top-1/3 left-1/4 group cursor-pointer">
+<div class="w-4 h-4 bg-energy-orange rounded-full glow-orange animate-pulse"></div>
+<div class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-surface-container-highest px-3 py-1 text-label-caps font-label-caps whitespace-nowrap opacity-0 group-hover:opacity-100 transition-standard">HARBOR ELITE</div>
+</div>
+<div class="absolute top-1/2 left-1/2 group cursor-pointer">
+<div class="w-4 h-4 bg-energy-orange rounded-full glow-orange"></div>
+<div class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-surface-container-highest px-3 py-1 text-label-caps font-label-caps whitespace-nowrap opacity-0 group-hover:opacity-100 transition-standard">DOWNTOWN APEX</div>
+</div>
+<div class="absolute bottom-1/3 right-1/4 group cursor-pointer">
+<div class="w-4 h-4 bg-energy-orange rounded-full glow-orange"></div>
+<div class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-surface-container-highest px-3 py-1 text-label-caps font-label-caps whitespace-nowrap opacity-0 group-hover:opacity-100 transition-standard">WESTSIDE PERFORMANCE</div>
+</div>
+</div>
+</section>
+<!-- Location Cards Grid -->
+<section class="max-w-container-max mx-auto px-gutter pb-section-gap-lg">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Card 1: Downtown Apex -->
+<article class="group relative bg-surface-container flex flex-col overflow-hidden border border-white/5 transition-standard hover:border-energy-orange/30">
+<div class="relative h-72 overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-standard duration-700" data-alt="An expansive, high-end industrial gym interior in a downtown skyscraper. Large windows reveal a city skyline during twilight. The facility is filled with premium matte black fitness equipment, illuminated by aggressive orange neon light strips. The atmosphere is intense, sophisticated, and focused on elite performance training." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi2rHKCwntP7CMUMtCxUJGhcNNNF5J4HEuEYf4zdx_oApkzqI-mv59Kr7eTdgLG6-AUyAZ1KUlG10hb5GKsN0kGA5IvhiUqzKwMRGU7AkLxK_bXEv6V9sYn9rhEhglAopeUqfiQJy-T567JravM32Rd8IQOayISbidqC4k8XNOtkFJV7h-BgfeKBmAiADwXLjfKNoOc04woWuIwPbzmpPSfV_utise4Ykb7E5Q7olRua2mHEmsblOHxhllrnevsVG9iezAP_3jflLt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-6">
+<span class="bg-energy-orange text-on-primary-container px-3 py-1 text-label-caps font-label-caps">FLAGSHIP</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">DOWNTOWN APEX</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        1200 Skyline Tower, Penthouse Level<br/>
+                        New York, NY 10001<br/>
+                        +1 (212) 555-0199
+                    </p>
+<div class="flex items-center gap-2 mb-6 text-energy-orange font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+                        OPEN 24/7 FOR ELITE MEMBERS
+                    </div>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="fitness_center">fitness_center</span>
+<span class="font-body-md text-body-md">Olympic Lifting Platforms</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="altitude">altitude</span>
+<span class="font-body-md text-body-md">Hypoxic Altitude Chamber</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="spa">spa</span>
+<span class="font-body-md text-body-md">Cryotherapy &amp; Recovery Lounge</span>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full py-4 bg-white/5 border border-white/10 font-label-caps text-label-caps hover:bg-energy-orange hover:text-on-primary-container transition-standard">VIEW SCHEDULE</button>
+<button class="w-full py-4 font-label-caps text-label-caps text-energy-orange border border-energy-orange/20 hover:bg-energy-orange/10 transition-standard flex items-center justify-center gap-2">
+                            GET DIRECTIONS <span class="material-symbols-outlined text-[16px]" data-icon="near_me">near_me</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2: Harbor Elite -->
+<article class="group relative bg-surface-container flex flex-col overflow-hidden border border-white/5 transition-standard hover:border-energy-orange/30">
+<div class="relative h-72 overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-standard duration-700" data-alt="A minimalist luxury gym located on a waterfront. The space features floor-to-ceiling glass walls reflecting the deep blue of the harbor. Dark, sleek rowing machines and cardiovascular equipment are perfectly aligned on polished concrete floors. The lighting is cool and clean, with subtle orange accents reflecting off the glass surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjkK-DrH0TstrUrAxicGFix0T0ZAP16kCbqOr8egjYANX1dxEjJ16pvyleOiwauMHcpX9N4PqtDdSTdSL88GALk_9J53xswWr5CGw-0pjKl2I8yLVzomJLGTChLFaAC0jqv2ExTW39SwlnhvWBwcKWgq_DTBN9kg6KTDLZ783s7vC_aV955rxxUBKNIX9wLdNwaQH9sl-ZGnKIKc2SPK5bF9YP3SFnkrlEQZNyqYLDIA0K0HEqPtGXHtegC5SuojHGbdgRkWFHiYtf"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-6">
+<span class="bg-surface-container-highest text-on-surface px-3 py-1 text-label-caps font-label-caps">WATERFRONT</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">HARBOR ELITE</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        88 Marina Drive, Pier 14<br/>
+                        Brooklyn, NY 11201<br/>
+                        +1 (718) 555-0244
+                    </p>
+<div class="flex items-center gap-2 mb-6 text-energy-orange font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+                        04:00 AM - 12:00 AM DAILY
+                    </div>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="waves">waves</span>
+<span class="font-body-md text-body-md">Cold Plunge &amp; Contrast Pools</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="kayaking">kayaking</span>
+<span class="font-body-md text-body-md">Performance Rowing Lab</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="restaurant">restaurant</span>
+<span class="font-body-md text-body-md">Macro-Optimized Juice Bar</span>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full py-4 bg-white/5 border border-white/10 font-label-caps text-label-caps hover:bg-energy-orange hover:text-on-primary-container transition-standard">VIEW SCHEDULE</button>
+<button class="w-full py-4 font-label-caps text-label-caps text-energy-orange border border-energy-orange/20 hover:bg-energy-orange/10 transition-standard flex items-center justify-center gap-2">
+                            GET DIRECTIONS <span class="material-symbols-outlined text-[16px]" data-icon="near_me">near_me</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 3: Westside Performance -->
+<article class="group relative bg-surface-container flex flex-col overflow-hidden border border-white/5 transition-standard hover:border-energy-orange/30">
+<div class="relative h-72 overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-standard duration-700" data-alt="A gritty yet premium warehouse-style gym on a rooftop. The scene shows heavy-duty power racks and rogue fitness equipment under an open sky at dawn. The aesthetic combines raw concrete with modern LED lighting and orange spray-painted details. It feels like an exclusive underground training ground for professional athletes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMkI9Yd7eZEQcTp3KRF74vJ0w4l6Zz6H-nrl8uL6gGnsLRnJ6UCR8l9P-9UHSYEhqcWHrZTy1NLlT0jYu5t3qLu0fgwEAoRPqVEIx34eJWtmFDXFopVdhqm8yh5sDO86Cpu63o_NQTKMrZegO3r2v5_rkcK3wO-glRuWA3YNC6PFvPQIS58jGWFpTVvsCaxjdH3ng1ntInrAPTH82eObVst9NvmZ4SjzzIROut8HkIy_DdUwHdIg2yGNtrBECBzRmEcyQd7XC_dab0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-6">
+<span class="bg-surface-container-highest text-on-surface px-3 py-1 text-label-caps font-label-caps">ROOFTOP</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">WESTSIDE PERFORMANCE</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        420 Industrial Way, West Wing<br/>
+                        Manhattan, NY 10019<br/>
+                        +1 (646) 555-0377
+                    </p>
+<div class="flex items-center gap-2 mb-6 text-energy-orange font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+                        05:00 AM - 11:00 PM DAILY
+                    </div>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="apartment">apartment</span>
+<span class="font-body-md text-body-md">Open-Air Rooftop Training</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="sprint">sprint</span>
+<span class="font-body-md text-body-md">40-Yard Sprint Track</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface/80">
+<span class="material-symbols-outlined text-energy-orange" data-icon="biotech">biotech</span>
+<span class="font-body-md text-body-md">Biometric Assessment Lab</span>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full py-4 bg-white/5 border border-white/10 font-label-caps text-label-caps hover:bg-energy-orange hover:text-on-primary-container transition-standard">VIEW SCHEDULE</button>
+<button class="w-full py-4 font-label-caps text-label-caps text-energy-orange border border-energy-orange/20 hover:bg-energy-orange/10 transition-standard flex items-center justify-center gap-2">
+                            GET DIRECTIONS <span class="material-symbols-outlined text-[16px]" data-icon="near_me">near_me</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-white/5 w-full py-section-gap-sm">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="font-headline-md text-headline-md font-black tracking-tighter text-energy-orange mb-4">YOUR GYM</div>
+<p class="text-on-surface-variant font-body-md text-body-md max-w-sm mb-8">Elite performance redefined. Join the network of high-achievers pushing the boundaries of human potential.</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant/60">© 2024 YOUR GYM. ELITE PERFORMANCE REDEFINED.</p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-energy-orange mb-6">NAVIGATE</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-energy-orange transition-standard font-body-md text-body-md block hover:translate-x-1" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-energy-orange transition-standard font-body-md text-body-md block hover:translate-x-1" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-energy-orange transition-standard font-body-md text-body-md block hover:translate-x-1" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-energy-orange mb-6">SUPPORT</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-energy-orange transition-standard font-body-md text-body-md block hover:translate-x-1" href="#">Contact Us</a></li>
+<li><a class="text-on-surface-variant hover:text-energy-orange transition-standard font-body-md text-body-md block hover:translate-x-1" href="#">FAQ</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth hover interactions for cards
+        document.querySelectorAll('article').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-8px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Search bar interaction
+        const searchInput = document.querySelector('input');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.style.borderColor = '#EF8218';
+        });
+        searchInput.addEventListener('blur', () => {
+            searchInput.parentElement.style.borderColor = 'rgba(255, 255, 255, 0.2)';
+        });
+    </script>
+</body></html> 
